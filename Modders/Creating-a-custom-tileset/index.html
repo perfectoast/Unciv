@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../assets/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -912,17 +912,6 @@
     <span class="md-ellipsis">
       
         useSummaryImages
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#unexploredtilecolor" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        unexploredTileColor
       
     </span>
   </a>
@@ -1941,17 +1930,6 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#unexploredtilecolor" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        unexploredTileColor
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
   <a href="#fogofwarcolor" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2101,7 +2079,7 @@
 <li>Else if there is an image called "Grassland+Jungle+Dyes+Trading post" we will use it instead.</li>
 <li>Otherwise, we will check if there is an image called "Grassland+Jungle" (BaseTerrain+Terrainfeatures) and "Dyes+Trading post" (Resource+Improvement) and use the remainings of it. Let's say you made an image called "Grassland+Jungle" but none called "Dyes+Trading post". In the end, we will then use the images "Grassland+Jungle", "Dyes" and "Trading post".</li>
 </ol>
-<p>All these images can also use era-dependant variants if you want to change the appearance of, let's say, "Trading post" throughout the game. Just create images and add the suffix "-[era name]".
+<p>All these images can also use era-dependent variants if you want to change the appearance of, let's say, "Trading post" throughout the game. Just create images and add the suffix "-[era name]".
 E.g. "Trading post-Classical era", "Trading post-Industrial era", etc.</p>
 <p>It is advised to use the layered approach (1 and 3) often because it comes with a few advantages. Mainly:</p>
 <ul>
@@ -2111,13 +2089,12 @@ E.g. "Trading post-Classical era", "Trading post-Industrial era", etc.</p>
 <p>You should keep in mind that the default rendering order is:
 BaseTerrain, TerrainFeatures, Resource, Improvement.</p>
 <h2 id="tileset-config">Tileset config</h2>
-<p>This is where tileset configs shine. You can use these to alter the way Unicv renders tiles.</p>
+<p>This is where tileset configs shine. You can use these to alter the way Unciv renders tiles.</p>
 <p>To create a config for your tileset you just need to create a new .json file under jsons/Tilesets/. Just create a .txt file and rename it to MyCoolTilesetExample.json. You only have to add things if you want to change them. Else the default values will be used.</p>
 <p>This is an example of such a config file that will be explain below:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">    </span><span class="nt">"useColorAsBaseTerrain"</span><span class="p">:</span><span class="w"> </span><span class="s2">"false"</span><span class="p">,</span>
 <span class="w">    </span><span class="nt">"useSummaryImages"</span><span class="p">:</span><span class="w"> </span><span class="s2">"true"</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">"unexploredTileColor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">"r"</span><span class="p">:</span><span class="mi">1</span><span class="p">,</span><span class="nt">"g"</span><span class="p">:</span><span class="mi">1</span><span class="p">,</span><span class="nt">"b"</span><span class="p">:</span><span class="mi">1</span><span class="p">,</span><span class="nt">"a"</span><span class="p">:</span><span class="mi">1</span><span class="p">},</span>
 <span class="w">    </span><span class="nt">"fogOfWarColor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">"r"</span><span class="p">:</span><span class="mi">1</span><span class="p">,</span><span class="nt">"g"</span><span class="p">:</span><span class="mi">0</span><span class="p">,</span><span class="nt">"b"</span><span class="p">:</span><span class="mi">0</span><span class="p">,</span><span class="nt">"a"</span><span class="p">:</span><span class="mi">1</span><span class="p">},</span>
 <span class="w">    </span><span class="nt">"fallbackTileSet"</span><span class="p">:</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span>
 <span class="w">    </span><span class="nt">"tileScale"</span><span class="p">:</span><span class="mf">0.9</span><span class="p">,</span>
@@ -2151,9 +2128,6 @@ BaseTerrain, TerrainFeatures, Resource, Improvement.</p>
 </tr>
 </tbody>
 </table>
-<h3 id="unexploredtilecolor">unexploredTileColor</h3>
-<p>A color defined with normalized RGBA values. Default value: "{"r":0.24705882, "g":0.24705882, "b":0.24705882, "a":1}" (DarkGray)</p>
-<p>Defines the color of the unexplored tiles.</p>
 <h3 id="fogofwarcolor">fogOfWarColor</h3>
 <p>A color defined with normalized RGBA values. Default value: "{"r":0, "g":0, "b":0, "a":1}" (Black)</p>
 <p>Defines the color of the fog of war. The color gets approximated by 60% to allow the colors of the images below to shine through.</p>
@@ -2289,10 +2263,10 @@ For example, a 3 frame animation for Sword units would have the files <code>Swor
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.c21346df.min.js"></script>
       
     
   </body>
