@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../assets/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -2788,6 +2788,12 @@
 <p>Applicable to: UnitTriggerable</p>
 </details>
 <details class="example">
+<summary>[<abbr title="`This Unit` or `Target Unit`.">unitTriggerTarget</abbr>] takes over the City-State owning the tile it's standing on</summary>
+<p>Only allows taking over City-States not at war with the unit's root nation. Does not require a friendship or an alliance with the target City-State.</p>
+<p>Example: "[This Unit] takes over the City-State owning the tile it's standing on"</p>
+<p>Applicable to: UnitTriggerable</p>
+</details>
+<details class="example">
 <summary>[<abbr title="`This Unit` or `Target Unit`.">unitTriggerTarget</abbr>] gets a name from the [<abbr title="The name of a unit name group found in UnitNameGroups.json, or one of their unique tags.">unitNameGroup</abbr>] group</summary>
 <p>Example: "[This Unit] gets a name from the [Scientist] group"</p>
 <p>Applicable to: UnitTriggerable</p>
@@ -2989,6 +2995,16 @@
 </details>
 <details class="example">
 <summary>City-State Influence recovers at twice the normal rate</summary>
+<p>Applicable to: Global</p>
+</details>
+<details class="example">
+<summary>Gain [<abbr title="This indicates a positive whole number, larger than zero, a '+' sign is optional.">positiveAmount</abbr>] Influence per turn with City-States you could demand tribute from</summary>
+<p>Example: "Gain [3] Influence per turn with City-States you could demand tribute from"</p>
+<p>Applicable to: Global</p>
+</details>
+<details class="example">
+<summary>Units are [<abbr title="This indicates a number, usually with a + or - sign, such as `+25` (this kind of parameter is often followed by '%' which is nevertheless not part of the value).">relativeAmount</abbr>]% more effective at intimidating City-States</summary>
+<p>Example: "Units are [+20]% more effective at intimidating City-States"</p>
 <p>Applicable to: Global</p>
 </details>
 <details class="example">
@@ -3424,6 +3440,16 @@
 <details class="example">
 <summary>[<abbr title="This indicates a number, usually with a + or - sign, such as `+25` (this kind of parameter is often followed by '%' which is nevertheless not part of the value).">relativeAmount</abbr>]% enemy spy effectiveness [cityFilter]</summary>
 <p>Example: "[+20]% enemy spy effectiveness [in all cities]"</p>
+<p>Applicable to: Global</p>
+</details>
+<details class="example">
+<summary>[<abbr title="This indicates a number, usually with a + or - sign, such as `+25` (this kind of parameter is often followed by '%' which is nevertheless not part of the value).">relativeAmount</abbr>]% counterintelligence effectiveness [cityFilter]</summary>
+<p>Example: "[+20]% counterintelligence effectiveness [in all cities]"</p>
+<p>Applicable to: Global</p>
+</details>
+<details class="example">
+<summary>[<abbr title="This indicates a number, usually with a + or - sign, such as `+25` (this kind of parameter is often followed by '%' which is nevertheless not part of the value).">relativeAmount</abbr>]% enemy counterintelligence effectiveness [cityFilter]</summary>
+<p>Example: "[+20]% enemy counterintelligence effectiveness [in all cities]"</p>
 <p>Applicable to: Global</p>
 </details>
 <details class="example">
@@ -4147,7 +4173,7 @@
 </details>
 <details class="example">
 <summary>Unbuildable</summary>
-<p>Blocks from being built, possibly by conditional. However it can still appear in the menu and be bought with other means such as Gold or Faith</p>
+<p>Blocks from being built and from the default Gold purchase, possibly by conditional. It is then hidden from the menu, unless a unique allows buying it, such as "Can be purchased with [<abbr title="This is one of the 7 major stats in the game - `Gold`, `Science`, `Production`, `Food`, `Happiness`, `Culture` and `Faith`. Note that the stat names need to be capitalized!">stat</abbr>] [cityFilter]" on the object or a civ's "May buy [buildingFilter] buildings with [<abbr title="This is one of the 7 major stats in the game - `Gold`, `Science`, `Production`, `Food`, `Happiness`, `Culture` and `Faith`. Note that the stat names need to be capitalized!">stat</abbr>] [cityFilter]"; in that case it is shown and can be bought</p>
 <p>Applicable to: Building, Unit, Improvement</p>
 </details>
 <details class="example">
@@ -4424,7 +4450,7 @@
 </details>
 <details class="example">
 <summary>Unbuildable</summary>
-<p>Blocks from being built, possibly by conditional. However it can still appear in the menu and be bought with other means such as Gold or Faith</p>
+<p>Blocks from being built and from the default Gold purchase, possibly by conditional. It is then hidden from the menu, unless a unique allows buying it, such as "Can be purchased with [<abbr title="This is one of the 7 major stats in the game - `Gold`, `Science`, `Production`, `Food`, `Happiness`, `Culture` and `Faith`. Note that the stat names need to be capitalized!">stat</abbr>] [cityFilter]" on the object or a civ's "May buy [buildingFilter] buildings with [<abbr title="This is one of the 7 major stats in the game - `Gold`, `Science`, `Production`, `Food`, `Happiness`, `Culture` and `Faith`. Note that the stat names need to be capitalized!">stat</abbr>] [cityFilter]"; in that case it is shown and can be bought</p>
 <p>Applicable to: Building, Unit, Improvement</p>
 </details>
 <details class="example">
@@ -4892,6 +4918,10 @@
 <p>Applicable to: Unit</p>
 </details>
 <details class="example">
+<summary>Cannot upgrade</summary>
+<p>Applicable to: Unit</p>
+</details>
+<details class="example">
 <summary>Destroys tile improvements when attacking</summary>
 <p>Applicable to: Unit</p>
 </details>
@@ -5350,7 +5380,7 @@
 </details>
 <details class="example">
 <summary>Unbuildable</summary>
-<p>Blocks from being built, possibly by conditional. However it can still appear in the menu and be bought with other means such as Gold or Faith</p>
+<p>Blocks from being built and from the default Gold purchase, possibly by conditional. It is then hidden from the menu, unless a unique allows buying it, such as "Can be purchased with [<abbr title="This is one of the 7 major stats in the game - `Gold`, `Science`, `Production`, `Food`, `Happiness`, `Culture` and `Faith`. Note that the stat names need to be capitalized!">stat</abbr>] [cityFilter]" on the object or a civ's "May buy [buildingFilter] buildings with [<abbr title="This is one of the 7 major stats in the game - `Gold`, `Science`, `Production`, `Food`, `Happiness`, `Culture` and `Faith`. Note that the stat names need to be capitalized!">stat</abbr>] [cityFilter]"; in that case it is shown and can be bought</p>
 <p>Applicable to: Building, Unit, Improvement</p>
 </details>
 <details class="example">
@@ -5732,8 +5762,8 @@
 </details>
 <h2 id="citystate-uniques">CityState uniques</h2>
 <details class="example">
-<summary>Provides military units every ≈[<abbr title="This indicates a positive whole number, larger than zero, a '+' sign is optional.">positiveAmount</abbr>] turns</summary>
-<p>Example: "Provides military units every ≈[3] turns"</p>
+<summary>Provides [baseUnitFilter] units every ≈[<abbr title="This indicates a positive whole number, larger than zero, a '+' sign is optional.">positiveAmount</abbr>] turns</summary>
+<p>Example: "Provides [Melee] units every ≈[3] turns"</p>
 <p>Applicable to: CityState</p>
 </details>
 <details class="example">
@@ -6819,7 +6849,7 @@ There is a conversion affecting dashes and leading/trailing blanks. Please make 
       <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
